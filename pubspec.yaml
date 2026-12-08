@@ -1,0 +1,45 @@
+name: ourlock
+description: "OurLock — local BLE smart-lock app for Android, iOS, and web. No account, no cloud."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.3
+
+  pointycastle: ^4.0.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: 6.0.0
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: Lexend
+      fonts:
+        - asset: assets/fonts/Lexend-400.ttf
+          weight: 400
+        - asset: assets/fonts/Lexend-500.ttf
+          weight: 500
+        - asset: assets/fonts/Lexend-600.ttf
+          weight: 600
+        - asset: assets/fonts/Lexend-700.ttf
+          weight: 700
+        - asset: assets/fonts/Lexend-800.ttf
+          weight: 800
+    - family: SourceSans3
+      fonts:
+        - asset: assets/fonts/SourceSans3-400.ttf
+          weight: 400
+        - asset: assets/fonts/SourceSans3-600.ttf
+          weight: 600
+        - asset: assets/fonts/SourceSans3-700.ttf
+          weight: 700
